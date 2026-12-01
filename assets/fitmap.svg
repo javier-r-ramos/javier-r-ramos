@@ -13,12 +13,12 @@
 <text x="32" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" >React</text>
 <rect x="79.5" y="150" width="62.9" height="20" rx="6" fill="#131d31" stroke="#26334f" />
 <text x="87.5" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" >Leaflet</text>
-<rect x="148.4" y="150" width="89.7" height="20" rx="6" fill="#131d31" stroke="#26334f" />
-<text x="156.4" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" >Google Maps</text>
-<rect x="244.10000000000002" y="150" width="62.9" height="20" rx="6" fill="#131d31" stroke="#26334f" />
-<text x="252.10000000000002" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" >Express</text>
-<rect x="313.0" y="150" width="49.5" height="20" rx="6" fill="#131d31" stroke="#26334f" />
-<text x="321.0" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" >MySQL</text>
-<rect x="368.5" y="150" width="36.1" height="20" rx="6" fill="#131d31" stroke="#26334f" />
-<text x="376.5" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" >JWT</text>
+<rect x="148.4" y="150" width="103.10000000000001" height="20" rx="6" fill="#131d31" stroke="#26334f" />
+<text x="156.4" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" >OpenStreetMap</text>
+<rect x="257.5" y="150" width="62.9" height="20" rx="6" fill="#131d31" stroke="#26334f" />
+<text x="265.5" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" >Express</text>
+<rect x="326.4" y="150" width="49.5" height="20" rx="6" fill="#131d31" stroke="#26334f" />
+<text x="334.4" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" >MySQL</text>
+<rect x="381.9" y="150" width="36.1" height="20" rx="6" fill="#131d31" stroke="#26334f" />
+<text x="389.9" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" >JWT</text>
 </svg>
