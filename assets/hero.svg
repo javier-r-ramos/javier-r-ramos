@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="Javier Rubiales Ramos, Junior Full Stack Developer. Animated diagram: client, API, services and databases.">
+<style>
+.still{display:none}
+.glow{opacity:0;animation:g 3.2s ease-in-out infinite}@keyframes g{20%{opacity:1}45%,100%{opacity:0}}
+.bl{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+.on{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.on,.glow,.bl{animation:none}.pk,.type{display:none}.still{display:block}}
+</style>
+<rect x="1" y="1" width="898" height="438" rx="16" fill="#0b1220" stroke="#26334f" />
+<circle cx="24" cy="24" r="5" fill="#f87171"/><circle cx="42" cy="24" r="5" fill="#fbbf24"/><circle cx="60" cy="24" r="5" fill="#34d399"/>
+<text x="84" y="29" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8b9bb8" >javier-r-ramos / system</text>
+<circle class="on" cx="790" cy="24" r="5" fill="#5eead4"/>
+<text x="803" y="29" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5eead4" >200 OK</text>
+<line x1="1" y1="46" x2="899" y2="46" stroke="#26334f"/>
+<text x="30" y="96" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="38" fill="#e6edf7" font-weight="700">Javier Rubiales Ramos</text>
+<text x="30" y="126" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#8b9bb8" >Junior Full Stack Developer  ·  Tuluá, Colombia</text>
+<g class="type"><clipPath id="c0"><rect x="30" y="144" height="26" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.1300;0.2900;0.3333;1.0000" values="0;412.8;412.8;0;0"/></rect></clipPath>
+<g clip-path="url(#c0)"><text x="30" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#5eead4" textLength="412.8">&gt; building microservices with PHP &amp; Laravel</text></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" keyTimes="0;0.0001;0.3333" values="1;1;0"/><rect class="bl" y="147" width="9" height="19" fill="#5eead4" x="32"><animate attributeName="x" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.1300;0.2900;0.3333;1.0000" values="32;444.8;444.8;32;32"/></rect></g></g>
+<g class="type"><clipPath id="c1"><rect x="30" y="144" height="26" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4633;0.6233;0.6667;1.0000" values="0;0;393.6;393.6;0;0"/></rect></clipPath>
+<g clip-path="url(#c1)"><text x="30" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#60a5fa" textLength="393.6">&gt; connecting React frontends to REST APIs</text></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" keyTimes="0;0.3333;0.6667" values="0;1;0"/><rect class="bl" y="147" width="9" height="19" fill="#60a5fa" x="32"><animate attributeName="x" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4633;0.6233;0.6667;1.0000" values="32;32;425.6;425.6;32;32"/></rect></g></g>
+<g class="type"><clipPath id="c2"><rect x="30" y="144" height="26" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.7967;0.9567;1.0000" values="0;0;336.0;336.0;0"/></rect></clipPath>
+<g clip-path="url(#c2)"><text x="30" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#fbbf24" textLength="336.0">&gt; modeling data: SQL, NoSQL and ETL</text></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" keyTimes="0;0.6667;0.9999" values="0;1;0"/><rect class="bl" y="147" width="9" height="19" fill="#fbbf24" x="32"><animate attributeName="x" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.7967;0.9567;1.0000" values="32;32;368.0;368.0;32"/></rect></g></g>
+<g class="still"><text x="30" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#5eead4" >&gt; building microservices with PHP &amp; Laravel</text></g>
+<rect x="30" y="195" width="180" height="190" rx="10" fill="#131d31" stroke="#26334f" />
+<rect x="44" y="195" width="152" height="3" fill="#60a5fa"/>
+<rect class="glow" style="animation-delay:0.0s" x="30" y="195" width="180" height="190" rx="10" fill="none" stroke="#60a5fa" stroke-width="2"/>
+<text x="44" y="225" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#60a5fa" font-weight="700" letter-spacing="2">CLIENT</text>
+<text x="44" y="262" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">React</text>
+<text x="44" y="292" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">Next.js</text>
+<text x="44" y="322" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">Angular</text>
+<text x="44" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">TypeScript / JS</text>
+<rect x="255" y="195" width="150" height="190" rx="10" fill="#131d31" stroke="#26334f" />
+<rect x="269" y="195" width="122" height="3" fill="#a78bfa"/>
+<rect class="glow" style="animation-delay:0.8s" x="255" y="195" width="150" height="190" rx="10" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<text x="269" y="225" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#a78bfa" font-weight="700" letter-spacing="2">API</text>
+<text x="269" y="262" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">REST</text>
+<text x="269" y="292" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">JWT · Sanctum</text>
+<text x="269" y="322" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">OAuth</text>
+<text x="269" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">microservices</text>
+<rect x="450" y="195" width="180" height="190" rx="10" fill="#131d31" stroke="#26334f" />
+<rect x="464" y="195" width="152" height="3" fill="#5eead4"/>
+<rect class="glow" style="animation-delay:1.6s" x="450" y="195" width="180" height="190" rx="10" fill="none" stroke="#5eead4" stroke-width="2"/>
+<text x="464" y="225" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#5eead4" font-weight="700" letter-spacing="2">SERVICES</text>
+<text x="464" y="262" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">PHP · Laravel</text>
+<text x="464" y="292" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">Node.js · Express</text>
+<text x="464" y="322" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">Python</text>
+<text x="464" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">Spring Boot (basic)</text>
+<rect x="675" y="195" width="195" height="190" rx="10" fill="#131d31" stroke="#26334f" />
+<rect x="689" y="195" width="167" height="3" fill="#fbbf24"/>
+<rect class="glow" style="animation-delay:2.4000000000000004s" x="675" y="195" width="195" height="190" rx="10" fill="none" stroke="#fbbf24" stroke-width="2"/>
+<text x="689" y="225" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#fbbf24" font-weight="700" letter-spacing="2">DATA</text>
+<text x="689" y="262" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">SQL   PostgreSQL</text>
+<text x="689" y="292" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">SQL   MySQL</text>
+<text x="689" y="322" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#fbbf24" xml:space="preserve">NoSQL MongoDB</text>
+<text x="689" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf7" xml:space="preserve">BaaS  Supabase</text>
+<line x1="210" y1="268" x2="255" y2="268" stroke="#26334f" stroke-width="2" stroke-dasharray="3 4"/>
+<circle class="pk" r="4" fill="#5eead4"><animateMotion dur="1.6s" repeatCount="indefinite" path="M210 268 L255 268"/></circle>
+<line x1="210" y1="318" x2="255" y2="318" stroke="#26334f" stroke-width="2" stroke-dasharray="3 4"/>
+<circle class="pk" r="4" fill="#fbbf24"><animateMotion dur="2.1s" repeatCount="indefinite" path="M255 318 L210 318"/></circle>
+<line x1="405" y1="268" x2="450" y2="268" stroke="#26334f" stroke-width="2" stroke-dasharray="3 4"/>
+<circle class="pk" r="4" fill="#5eead4"><animateMotion dur="1.6s" repeatCount="indefinite" path="M405 268 L450 268"/></circle>
+<line x1="405" y1="318" x2="450" y2="318" stroke="#26334f" stroke-width="2" stroke-dasharray="3 4"/>
+<circle class="pk" r="4" fill="#fbbf24"><animateMotion dur="2.1s" repeatCount="indefinite" path="M450 318 L405 318"/></circle>
+<line x1="630" y1="268" x2="675" y2="268" stroke="#26334f" stroke-width="2" stroke-dasharray="3 4"/>
+<circle class="pk" r="4" fill="#5eead4"><animateMotion dur="1.6s" repeatCount="indefinite" path="M630 268 L675 268"/></circle>
+<line x1="630" y1="318" x2="675" y2="318" stroke="#26334f" stroke-width="2" stroke-dasharray="3 4"/>
+<circle class="pk" r="4" fill="#fbbf24"><animateMotion dur="2.1s" repeatCount="indefinite" path="M675 318 L630 318"/></circle>
+<text x="30" y="418" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5eead4" >● request</text>
+<text x="130" y="418" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#fbbf24" >● response</text>
+<text x="870" y="418" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8b9bb8" text-anchor="end">every layer here is something I have worked with</text>
+</svg>
