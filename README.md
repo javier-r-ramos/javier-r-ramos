@@ -12,13 +12,13 @@
 ```json
 {
   "name": "Javier Rubiales Ramos",
-  "role": "Junior Full Stack Developer @ Sian Exus",
+  "role": "Junior Full Stack Developer",
   "location": "Tuluá, Valle del Cauca, Colombia",
   "education": [
     "Software Development Technology, Universidad del Valle (final stage)",
     "International Diploma in Data Engineering (completed)"
   ],
-  "interests": ["backend", "data", "cybersecurity"],
+  "interests": ["fronted", "backend", "data", "cybersecurity"],
   "open_to": ["remote", "hybrid"],
   "languages": { "spanish": "native", "english": "basic, still learning" }
 }
